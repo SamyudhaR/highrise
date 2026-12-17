@@ -1,3 +1,5 @@
+![Highrise](banner.png)
+
 # Highrise
 
 Opportunities come to you. A Mac desktop widget for conferences, research, internships, competitions, fellowships and more, matched to your level, interests and region.
