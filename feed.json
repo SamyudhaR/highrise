@@ -1,0 +1,3021 @@
+{
+ "updated": "2026-12-17",
+ "items": [
+  {
+   "id": "8c69bb5b36",
+   "title": "Summer Science Research Program (SSRP)",
+   "organizer": "The Rockefeller University (RockEDU)",
+   "url": "https://www.rockefeller.edu/outreach/ssrp/",
+   "category": "research",
+   "deadline": "2027-01-04",
+   "confirmed": true,
+   "levels": [
+    "high_school"
+   ],
+   "fields": [
+    "science"
+   ],
+   "place": "United States",
+   "open_to": "any",
+   "min_age": 16,
+   "max_age": null,
+   "free": null,
+   "cost": "Cost not confirmed; the program is reported to be free",
+   "summary": "Seven-week, in-person lab research program in New York City, from about June 21 to August 5, 2027. Open to current high school juniors and seniors who are at least 16 by the start date. Interviews are held by Zoom in March.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "bc707f58ad",
+   "title": "Summer Student Program (High School)",
+   "organizer": "Memorial Sloan Kettering Cancer Center",
+   "url": "https://www.mskcc.org/education-training/summer-student",
+   "category": "research",
+   "deadline": "2027-02-05",
+   "confirmed": true,
+   "levels": [
+    "high_school"
+   ],
+   "fields": [
+    "science"
+   ],
+   "place": "United States",
+   "open_to": [
+    "United States"
+   ],
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "Not confirmed",
+   "summary": "Eight-week cancer research placement in New York City. Applicants need a permanent home address in New York, New Jersey or Connecticut. Applications opened December 1, 2026.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "8832b598b3",
+   "title": "Simons Summer Research Program",
+   "organizer": "Stony Brook University",
+   "url": "https://www.stonybrook.edu/simons/apply/",
+   "category": "research",
+   "deadline": "2027-02-05",
+   "confirmed": true,
+   "levels": [
+    "high_school"
+   ],
+   "fields": [
+    "science",
+    "tech"
+   ],
+   "place": "United States",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "One source mentions a $75 fee; tuition is reported as free",
+   "summary": "Six-week program (June 28 to August 6, 2027) where students work in a faculty lab. It is for rising seniors and admits fewer than 5%. Schools nominate students by January 29, and a teacher recommendation is due February 12.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "5857187bfb",
+   "title": "Research Training Program for High School Students",
+   "organizer": "Seattle Children's Research Institute",
+   "url": "https://www.seattlechildrens.org/research/centers-programs/science-education-department/high-school-training-programs/",
+   "category": "research",
+   "deadline": "2027-03-08",
+   "confirmed": true,
+   "levels": [
+    "high_school"
+   ],
+   "fields": [
+    "science"
+   ],
+   "place": "United States",
+   "open_to": [
+    "United States"
+   ],
+   "min_age": null,
+   "max_age": null,
+   "free": true,
+   "cost": "No fee or tuition; $2,000 stipend",
+   "summary": "Four-week in-person research program in Seattle for 24 students. Applications open January 4, 2027. Participants need an SSN or ITIN for the taxable stipend.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "4252f49b96",
+   "title": "Carnegie Mellon AI Scholars",
+   "organizer": "Carnegie Mellon University Pre-College",
+   "url": "https://www.cmu.edu/pre-college/academic-programs/ai_scholars.html",
+   "category": "research",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "high_school"
+   ],
+   "fields": [
+    "tech"
+   ],
+   "place": "United States",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "Described as fully funded and merit-based; not verified",
+   "summary": "AI program for rising high school seniors. We couldn't find a 2027 deadline, so check the official page for dates, location and eligibility.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "384ec8a604",
+   "title": "High School Business and Artificial Intelligence (AI) Video Pitch Competition",
+   "organizer": "Stevens Institute of Technology, School of Business",
+   "url": "https://www.stevens.edu/page-basic/high-school-entrepreneurship-and-artificial-intelligence-ai-video-pitch",
+   "category": "competitions",
+   "deadline": "2027-01-08",
+   "confirmed": true,
+   "levels": [
+    "high_school"
+   ],
+   "fields": [
+    "business",
+    "tech"
+   ],
+   "place": "Online",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "",
+   "summary": "Students pitch an AI-based business idea in a short video. Registration closes January 8, 2027 and videos are due January 15, 2027. We couldn't confirm the fee or the eligibility rules, so check the page.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "4d83279d21",
+   "title": "Diamond Challenge (High School Entrepreneurship Competition)",
+   "organizer": "University of Delaware, Horn Entrepreneurship",
+   "url": "https://diamondchallenge.org",
+   "category": "competitions",
+   "deadline": "2027-02-01",
+   "confirmed": false,
+   "levels": [
+    "high_school"
+   ],
+   "fields": [
+    "business",
+    "tech"
+   ],
+   "place": "United States",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "",
+   "summary": "This year-long contest is for teams of 2-4 students with an adult advisor, and it has a $100,000 prize pool. The Feb 1, 2027 deadline is for the infographic. The final video and essay are due April 5, 2027. We didn't see these dates on the organizer's own page, and we couldn't confirm the fee.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "a84deda9a8",
+   "title": "Swift Student Challenge",
+   "organizer": "Apple",
+   "url": "https://developer.apple.com/swift-student-challenge/",
+   "category": "competitions",
+   "deadline": "2027-02-28",
+   "confirmed": true,
+   "levels": [
+    "high_school",
+    "undergrad"
+   ],
+   "fields": [
+    "tech",
+    "arts"
+   ],
+   "place": "Online",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "",
+   "summary": "Students submit an original app playground built in Swift, and submissions are open February 8–28, 2027. Apple also runs free preparation sessions. We couldn't confirm the fee or the age and eligibility rules, so check Apple's page.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "4a7346562f",
+   "title": "Nationwide High School Regional Science Bowl",
+   "organizer": "U.S. Department of Energy, Office of Science",
+   "url": "https://science.osti.gov/wdts/nsb/Regional-Competitions/High-School-Regionals/Nationwide-High-School-Regional-Science-Bowl",
+   "category": "competitions",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "high_school"
+   ],
+   "fields": [
+    "science",
+    "tech"
+   ],
+   "place": "United States",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "Registration fee listed as n/a; confirm with your regional coordinator",
+   "summary": "This is a team quiz competition on science and math. Regional events are run by local host organizations, and the one we saw is on March 6, 2027. Registration opened October 5, 2026. We didn't find a registration deadline, and each region sets its own, so check your region's date.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "d0a3294b25",
+   "title": "Vermont Pitch Challenge",
+   "organizer": "University of Vermont, Undergraduate Admissions",
+   "url": "https://www.uvm.edu/admissions/vermont-pitch-challenge",
+   "category": "competitions",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "high_school"
+   ],
+   "fields": [
+    "business"
+   ],
+   "place": "United States",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "",
+   "summary": "This pitch contest for grades 10-12 offers cash prizes and a UVM scholarship. Submissions for 2027 are open, but we didn't find a deadline or the fee, so check the page.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "d330678fba",
+   "title": "Governor's School for Entrepreneurs (GSE) Summer Startup",
+   "organizer": "Governor's School for Entrepreneurs (Kentucky), hosted at the University of Kentucky",
+   "url": "https://kentuckygse.com",
+   "category": "summer_programs",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "high_school"
+   ],
+   "fields": [
+    "business"
+   ],
+   "place": "United States",
+   "open_to": [
+    "United States"
+   ],
+   "min_age": null,
+   "max_age": null,
+   "free": true,
+   "cost": "Free for Kentucky students in grades 9-11",
+   "summary": "A three-week residential startup program on UK's campus (planned June 20 to July 11, 2027) where students build and pitch a business. Open to Kentucky students only. A third-party listing says the deadline is Feb 1, 2027, and the 2026 deadline was Jan 16, so check kentuckygse.com for the exact date.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "5f0631b4b6",
+   "title": "Summer High School Internship Program (SHIP)",
+   "organizer": "Fred Hutch Cancer Center (Seattle)",
+   "url": "https://www.fredhutch.org/en/education-training/high-school-students/summer-high-school-internship-program.html",
+   "category": "summer_programs",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "high_school"
+   ],
+   "fields": [
+    "science"
+   ],
+   "place": "United States",
+   "open_to": [
+    "United States"
+   ],
+   "min_age": 16,
+   "max_age": null,
+   "free": true,
+   "cost": "Paid internship. No housing provided.",
+   "summary": "An eight-week, full-time paid research internship for rising seniors in the Seattle area. Out-of-state students are not accepted. We found only 2026 dates on the official site (June 22 to Aug 14), so the 2027 deadline is unconfirmed. One third-party source said March 8, 2027.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "9a68ea97f7",
+   "title": "High School Summer Internship Program",
+   "organizer": "Magee-Womens Research Institute (Pittsburgh)",
+   "url": "https://mageewomens.org/for-researchers/education/high-school-summer-internship-program",
+   "category": "summer_programs",
+   "deadline": "2027-02-08",
+   "confirmed": true,
+   "levels": [
+    "high_school"
+   ],
+   "fields": [
+    "science"
+   ],
+   "place": "United States",
+   "open_to": [
+    "United States"
+   ],
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "Not stated in results. Check the program page.",
+   "summary": "A biomedical research internship for sophomores and juniors, running June 14 to July 27, 2027. The Feb 8, 2027 deadline comes from the organizer's page. We didn't confirm whether it is limited to the Pittsburgh area, so check before applying.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "b6afcd19fb",
+   "title": "Princeton University Summer Journalism Program (PSJP)",
+   "organizer": "Princeton University",
+   "url": "https://precollege.princeton.edu/portal/psjp_application",
+   "category": "summer_programs",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "high_school"
+   ],
+   "fields": [
+    "arts"
+   ],
+   "place": "United States",
+   "open_to": [
+    "United States"
+   ],
+   "min_age": null,
+   "max_age": null,
+   "free": true,
+   "cost": "Free, including travel, housing and meals",
+   "summary": "A free, year-long program for about 40 rising seniors from low-income backgrounds. It is online in July, then 10 days on campus. Third-party sources say the deadline is Jan 25, 2027, but we didn't see it on the official site.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "41b1ba7921",
+   "title": "Summer Entrepreneurship Institute",
+   "organizer": "University of Michigan-Flint Hagerman Center",
+   "url": "https://www.umflint.edu/som/hagerman-center/sei/",
+   "category": "summer_programs",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "high_school"
+   ],
+   "fields": [
+    "business"
+   ],
+   "place": "United States",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": false,
+   "cost": "$50 for three days; need-based scholarships available",
+   "summary": "A three-day entrepreneurship program on June 15-17, 2027, for high school juniors and seniors. A news summary gave a deadline of April 29, 2027, but we didn't confirm it on the organizer's page. Check the date there.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "874b1dd5e2",
+   "title": "United Hacks V8",
+   "organizer": "Hack Club-style student org (listed on Devpost)",
+   "url": "https://potenue.com/2026/12/01/united-hacks-v8-2027/",
+   "category": "hackathons",
+   "deadline": "2027-01-08",
+   "confirmed": false,
+   "levels": [
+    "high_school"
+   ],
+   "fields": [
+    "tech"
+   ],
+   "place": "Online",
+   "open_to": "any",
+   "min_age": 13,
+   "max_age": null,
+   "free": true,
+   "cost": "Free to enter",
+   "summary": "A free online hackathon on Jan 8–10, 2027 with cash prizes. The link is a third-party listing, so check the organizer's Devpost page for the registration cutoff.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "90f108608f",
+   "title": "Earth Hacks 2027",
+   "organizer": "STEM Hackathon Hub listing (student-run, San Francisco)",
+   "url": "https://stemhackathonhub.org/events/earth-hacks-2027",
+   "category": "hackathons",
+   "deadline": "2027-01-23",
+   "confirmed": false,
+   "levels": [
+    "high_school"
+   ],
+   "fields": [
+    "science",
+    "tech"
+   ],
+   "place": "United States",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": true,
+   "cost": "Free",
+   "summary": "An in-person, climate and environment-themed hackathon in San Francisco on Jan 23–24, 2027 for grades 9–12. The deadline shown is the event start date, and the link is an aggregator listing, so confirm the sign-up details with the organizer.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "c662581ccb",
+   "title": "Hack the Track 2027",
+   "organizer": "Hack the Track (Louisville, KY)",
+   "url": "https://www.hackthetrack.org/",
+   "category": "hackathons",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "high_school"
+   ],
+   "fields": [
+    "tech",
+    "business"
+   ],
+   "place": "United States",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": true,
+   "cost": "Free",
+   "summary": "A local Louisville, Kentucky hackathon for grades 8–12. Its 2027 dates are listed as 'coming soon', so no deadline is published yet.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "5e44bf3f72",
+   "title": "Next Generation STEM Internship (NGSI) – Summer 2027",
+   "organizer": "Oak Ridge National Laboratory (U.S. Dept. of Energy)",
+   "url": "https://www.ornl.gov/next-generation-stem-internship/",
+   "category": "internships",
+   "deadline": "2027-02-26",
+   "confirmed": true,
+   "levels": [
+    "grad",
+    "high_school",
+    "undergrad"
+   ],
+   "fields": [
+    "science",
+    "tech"
+   ],
+   "place": "United States",
+   "open_to": "any",
+   "min_age": 16,
+   "max_age": null,
+   "free": true,
+   "cost": "No fee; paid stipend",
+   "summary": "On-site research internship at ORNL, June 7 to July 23, 2027, with a lab mentor. Local program: you must attend a high school or home school in one of ten East Tennessee counties, be a U.S. citizen or permanent resident, and have a 3.0 GPA or higher.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "47df714b25",
+   "title": "Heithoff-Brody High School Summer Scholars",
+   "organizer": "Salk Institute for Biological Studies",
+   "url": "https://www.salk.edu/about/education-outreach/programs/high-school-scholars/faq/",
+   "category": "internships",
+   "deadline": "2027-02-15",
+   "confirmed": true,
+   "levels": [
+    "high_school"
+   ],
+   "fields": [
+    "science"
+   ],
+   "place": "United States",
+   "open_to": [
+    "United States"
+   ],
+   "min_age": 16,
+   "max_age": null,
+   "free": true,
+   "cost": "No fee; paid internship",
+   "summary": "Eight-week paid biomedical research internship in a Salk lab, June 14 to August 6, 2027. Local program: you must be a San Diego County resident attending a high school in the county, be 16 by June 14, 2027, and have work authorization.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "0e49d06cc0",
+   "title": "Fermilab PRISM (Program for Research, Innovation, and STEM Mentorship) – 2027",
+   "organizer": "Fermilab",
+   "url": "https://internships.fnal.gov/fermilab-program-for-research-innovation-and-stem-mentorship-prism/",
+   "category": "internships",
+   "deadline": "2027-03-01",
+   "confirmed": true,
+   "levels": [
+    "high_school"
+   ],
+   "fields": [
+    "science",
+    "tech"
+   ],
+   "place": "United States",
+   "open_to": [
+    "United States"
+   ],
+   "min_age": null,
+   "max_age": null,
+   "free": true,
+   "cost": "No fee; $500/week stipend; housing not provided",
+   "summary": "Four-week mentored STEM research program at Fermilab, July 12 to August 6, 2027. Local program: you must be enrolled in an Illinois high school, be a U.S. citizen, and be a rising senior or a 2027 graduate. Applications open January 12, 2027.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "90b7b66721",
+   "title": "Code2College High School Technical Internship Pathway",
+   "organizer": "Code2College",
+   "url": "https://www.eduavenues.com/student-opportunities/code2college-high-school-technical-internships",
+   "category": "internships",
+   "deadline": "2027-04-23",
+   "confirmed": false,
+   "levels": [
+    "high_school"
+   ],
+   "fields": [
+    "tech",
+    "business"
+   ],
+   "place": "United States",
+   "open_to": [
+    "United States"
+   ],
+   "min_age": null,
+   "max_age": null,
+   "free": true,
+   "cost": "Free; we did not verify this on the organizer's site",
+   "summary": "Free tech-skills training for U.S. students entering grades 9-12. It can lead to a paid technical internship with a partner employer. The deadline is from a third-party listing, not Code2College's own site, and an earlier early-decision deadline may apply, so check the organizer's site.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "288082e3a6",
+   "title": "Science Research Mentoring Program (SRMP)",
+   "organizer": "American Museum of Natural History",
+   "url": "https://www.amnh.org/learn-teach/teens/science-research-mentoring-program/join-srmp",
+   "category": "volunteering",
+   "deadline": "2027-03-08",
+   "confirmed": true,
+   "levels": [
+    "high_school"
+   ],
+   "fields": [
+    "science"
+   ],
+   "place": "United States",
+   "open_to": [
+    "United States"
+   ],
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "Cost not stated in my search results; check the AMNH page",
+   "summary": "Mentored science research for NYC high school students, September to June, with a summer institute at the museum. The application is short-answer only, with no transcripts or recommendation letters. A third-party guide says it is for NYC 10th and 11th graders, so confirm eligibility with AMNH.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "4297037e76",
+   "title": "Environmental Interns (High School Service Internship)",
+   "organizer": "Math Science Nucleus (funded by Alameda County Flood Control and Water Conservation District)",
+   "url": "https://form.jotform.com/263335446914158",
+   "category": "volunteering",
+   "deadline": "2027-04-02",
+   "confirmed": false,
+   "levels": [
+    "high_school"
+   ],
+   "fields": [
+    "science"
+   ],
+   "place": "United States",
+   "open_to": [
+    "United States"
+   ],
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "Not stated; confirm with Math Science Nucleus",
+   "summary": "A five-day local environmental service internship at Tule Ponds in Alameda County, California, July 19–23, 2027. It selects 10–15 students who are sophomores or older and have taken a year of high school science. We only saw the deadline on a Jotform application, not on the organizer's own page.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "186e90c7c6",
+   "title": "CodeDay Labs (open-source internships for students)",
+   "organizer": "CodeDay (nonprofit)",
+   "url": "https://labs.codeday.org/",
+   "category": "volunteering",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "high_school",
+    "undergrad"
+   ],
+   "fields": [
+    "tech"
+   ],
+   "place": "Online",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "Not confirmed; check labs.codeday.org",
+   "summary": "A fully online program where students work on open-source software with industry mentors. A helpdesk page says applications open around January–February for a summer session, but we found no published 2027 dates. Confirm high school eligibility and cost with labs@codeday.org.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "87736f3965",
+   "title": "MBZUAI AI Reach",
+   "organizer": "Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)",
+   "url": "https://mbzuai.ac.ae/study/ai-reach/",
+   "category": "research",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "high_school"
+   ],
+   "fields": [
+    "science",
+    "tech"
+   ],
+   "place": "United Arab Emirates",
+   "open_to": "any",
+   "min_age": 16,
+   "max_age": 18,
+   "free": true,
+   "cost": "Described as fully funded; confirm travel and housing details on the organizer's page",
+   "summary": "Selective two-week on-campus AI research program in Abu Dhabi, with no prior research experience required. The official page says 2027 applications open in late 2026, but we saw no exact deadline. The 2026 session ran June 14–26, so the 2027 dates are probably similar but are unpublished.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "554973cd7a",
+   "title": "MBZUAI NextGen Summer Program",
+   "organizer": "Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)",
+   "url": "https://mbzuai.ac.ae/study/nextgen-programs/",
+   "category": "research",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "high_school"
+   ],
+   "fields": [
+    "science",
+    "tech"
+   ],
+   "place": "United Arab Emirates",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": false,
+   "cost": "2025 edition cost AED 500; 2027 fee unconfirmed",
+   "summary": "Week-long AI program in Abu Dhabi for UAE-based high school students. Sources disagree on the eligible grades (9–10 or 10–12). We saw only 2025 details, so check the 2027 dates and fees.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "f8ff48c2f2",
+   "title": "Talaria Summer Institute",
+   "organizer": "Talaria",
+   "url": "https://borderless.so/ja/extracurricular-programs/talaria/talaria-summer-institute",
+   "category": "research",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "high_school"
+   ],
+   "fields": [
+    "science",
+    "tech"
+   ],
+   "place": "Online",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": true,
+   "cost": "Listed as free by a third-party aggregator; verify with the organizer",
+   "summary": "Six-week online research program that pairs high school students with scientist mentors. The portal was reported closed as of November 2026 and is expected to reopen in 2027. We found this only on an aggregator page, not the organizer's own site, and no 2027 dates are announced.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "1bc396d7f1",
+   "title": "Blue Ocean Student Entrepreneur Competition 2027",
+   "organizer": "Blue Ocean Student Entrepreneurs Corporation (non-profit)",
+   "url": "https://www.blueoceancompetition.org",
+   "category": "competitions",
+   "deadline": "2027-02-21",
+   "confirmed": false,
+   "levels": [
+    "high_school"
+   ],
+   "fields": [
+    "business"
+   ],
+   "place": "Online",
+   "open_to": "any",
+   "min_age": 14,
+   "max_age": 18,
+   "free": true,
+   "cost": "Free to enter, per third-party listings",
+   "summary": "Students enter alone or in teams of up to 5. They submit a video pitch after finishing an online mini-course. Prizes are $1,000, $750 and $500, and winners are announced in May 2027. We only saw the Feb 21 deadline on third-party sites, not the organizer's page, so check the rules there.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "05c412c7f5",
+   "title": "Code Battle (UAE National Coding Championship)",
+   "organizer": "iCodejr with Dtec (Dubai Silicon Oasis)",
+   "url": "https://codebattle.tech",
+   "category": "competitions",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "high_school"
+   ],
+   "fields": [
+    "tech"
+   ],
+   "place": "United Arab Emirates",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": true,
+   "cost": "Described as free to enter (2025 edition)",
+   "summary": "This is an in-person school-team coding contest in Dubai, with teams of 2-3 and a teacher as contact. We found only 2025 edition details and no 2027 dates, so check the organizer's site for the next round. Eligibility may be limited to students enrolled in UAE schools.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "3701662f5d",
+   "title": "Emirates Young Scientist Competition (Senior Level, Grades 9-12)",
+   "organizer": "UAE Ministry of Education / Advanced Technology Research Council (ATRC)",
+   "url": "https://challengeon.atrc.ae/en/challenges/eysc2026",
+   "category": "competitions",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "high_school"
+   ],
+   "fields": [
+    "science",
+    "tech"
+   ],
+   "place": "United Arab Emirates",
+   "open_to": [
+    "United Arab Emirates"
+   ],
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "",
+   "summary": "This is a national science research competition for teams of 2-3 UAE school students, registered by a supervising teacher. The 2026 edition's deadlines have passed (final submission 14 July 2026). No 2027 dates were found, so ask your school's science coordinator to watch the ATRC challenge platform.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "3d8f36fef9",
+   "title": "NYU Abu Dhabi Summer Academy",
+   "organizer": "NYU Abu Dhabi",
+   "url": "https://nyuad.nyu.edu/en/academics/community-programs/summer-academy/application-and-selection-process.html",
+   "category": "summer_programs",
+   "deadline": "2027-01-08",
+   "confirmed": true,
+   "levels": [
+    "high_school"
+   ],
+   "fields": [
+    "science",
+    "tech",
+    "business",
+    "arts"
+   ],
+   "place": "United Arab Emirates",
+   "open_to": [
+    "United Arab Emirates"
+   ],
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "A third-party listing says fully funded; confirm on the official page",
+   "summary": "Summer 2027 classes at NYUAD run in July and early August. Students can't apply directly, because a school counselor or leader must nominate them (listed for students finishing Grade 10 or Year 11). Ask your school soon, because the application window closes January 8.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "8d57186684",
+   "title": "MBZUAI AI Reach & Advance (AIR) Summer Research Program",
+   "organizer": "Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)",
+   "url": "https://mbzuai.ac.ae/academics/pathway-programs/ai-reach-advance-summer-research",
+   "category": "summer_programs",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "high_school"
+   ],
+   "fields": [
+    "tech",
+    "science"
+   ],
+   "place": "United Arab Emirates",
+   "open_to": "any",
+   "min_age": 16,
+   "max_age": 18,
+   "free": null,
+   "cost": "Not stated in the sources we found",
+   "summary": "A summer AI research program for high schoolers aged about 16–18, with strong STEM and English grades required (about 90% or above). The page says 2027 applications open in late 2026, but we saw no exact deadline, so check the page now. We also couldn't confirm whether it is open to non-residents.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "7cbbc86f20",
+   "title": "Founder Mode Bootcamp (Dubai Knowledge Park)",
+   "organizer": "Founder Mode Bootcamp",
+   "url": "https://www.foundermodebootcamp.com/",
+   "category": "summer_programs",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "high_school"
+   ],
+   "fields": [
+    "business"
+   ],
+   "place": "United Arab Emirates",
+   "open_to": "any",
+   "min_age": 13,
+   "max_age": 20,
+   "free": null,
+   "cost": "Not stated; check the site before committing",
+   "summary": "A 12-week in-person startup program for teens at Dubai Knowledge Park, where students build a real business. The first cohort started in September 2026, and we found no confirmed dates for the next intake. It is a private provider, so ask about cost and outcomes before applying.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "ab1d899024",
+   "title": "Space Prize Challenge Abu Dhabi 2027",
+   "organizer": "Space Prize (hosted by NYU Abu Dhabi)",
+   "url": "https://spaceprize.org/ad",
+   "category": "hackathons",
+   "deadline": "2026-12-18",
+   "confirmed": false,
+   "levels": [
+    "high_school"
+   ],
+   "fields": [
+    "science",
+    "tech"
+   ],
+   "place": "United Arab Emirates",
+   "open_to": "any",
+   "min_age": 14,
+   "max_age": 17,
+   "free": null,
+   "cost": "",
+   "summary": "A three-day Space Camp at NYU Abu Dhabi (Jan 22–24, 2027) for up to 180 students, then a 90-second video stage and an April 2027 awards ceremony. No prior experience is needed. The deadline is tomorrow and comes from NYUAD's announcement, not the organizer's page. Eligibility is advertised for Abu Dhabi high schoolers, so check it before applying.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "456deed509",
+   "title": "Takween Al Ghurair Innovation Challenge (2026–2027)",
+   "organizer": "Abdulla Al Ghurair Foundation",
+   "url": "https://takweenagfchallenge.com",
+   "category": "hackathons",
+   "deadline": "2027-01-17",
+   "confirmed": false,
+   "levels": [
+    "high_school"
+   ],
+   "fields": [
+    "business",
+    "science",
+    "tech"
+   ],
+   "place": "United Arab Emirates",
+   "open_to": [
+    "United Arab Emirates"
+   ],
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "",
+   "summary": "Teams of 3–4 students in grades 9–12 pick a technology track (agriculture and climate) or a non-technology track (food systems and community resilience). It is aimed at Emirati students, and it's unclear whether non-Emirati residents can join. The deadline comes from news reports, not the organizer's page.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "56005eaa13",
+   "title": "Curtin Dubai Inter-School STEM Challenge 2027",
+   "organizer": "Curtin University Dubai",
+   "url": "https://curtindubai.ac.ae/stem-challenge/",
+   "category": "hackathons",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "high_school"
+   ],
+   "fields": [
+    "science",
+    "tech"
+   ],
+   "place": "United Arab Emirates",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "",
+   "summary": "An inter-school STEM competition on 24–25 April 2027 in Dubai for students in Grade 9 and above. Registration is open, but we found no closing date. Teams register through the school, and the page's dates are labelled inconsistently.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "9789f84e05",
+   "title": "UAE InnovAIte Hackathon 2027",
+   "organizer": "UAE InnovAIte",
+   "url": "https://www.uae-innovaite.com/",
+   "category": "hackathons",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "high_school"
+   ],
+   "fields": [
+    "tech"
+   ],
+   "place": "United Arab Emirates",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "",
+   "summary": "A national AI hackathon for UAE high school students, with an online build and in-person finals. The site says 2027 registration is opening soon, but its register page says registration has closed. Dates are not announced.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "3698936eb0",
+   "title": "HackOut! 2027: Technology for Good",
+   "organizer": "HackOut / Branch Out (on Devpost)",
+   "url": "https://hackout-branchout.devpost.com/",
+   "category": "hackathons",
+   "deadline": "2027-01-01",
+   "confirmed": false,
+   "levels": [
+    "high_school"
+   ],
+   "fields": [
+    "tech"
+   ],
+   "place": "Online",
+   "open_to": "any",
+   "min_age": 13,
+   "max_age": 18,
+   "free": true,
+   "cost": "Free",
+   "summary": "A free online hackathon for teams of 2–4 students aged 13–18, with projects built in January 2027. Registration is reported to close Jan 1, 2027, but the Devpost page also lists a Feb 1 deadline. Confirm which applies before you commit.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "245cb4fa8e",
+   "title": "ADEK Work Placement Program (Abu Dhabi)",
+   "organizer": "Abu Dhabi Department of Education and Knowledge (ADEK)",
+   "url": "https://adek.gov.ae/Media-Centre/News/ADEK-Part-Time-Work-Placement-Program-Expands-to-Equip-Students-with-Real-World-Experience",
+   "category": "internships",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "high_school"
+   ],
+   "fields": [
+    "business",
+    "science",
+    "tech"
+   ],
+   "place": "United Arab Emirates",
+   "open_to": [
+    "United Arab Emirates"
+   ],
+   "min_age": 15,
+   "max_age": 18,
+   "free": null,
+   "cost": "",
+   "summary": "Supervised 1-2 week work placements with Abu Dhabi organisations during school breaks. About 578 students took part in summer 2026, and a winter round was planned. We found no 2027 dates or application steps, so ask your school counsellor. The 15-18 age range comes from a participant's LinkedIn post, not an ADEK page.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "2ba6e8bfdd",
+   "title": "UAE Government Internships Directory and Summer Programme",
+   "organizer": "UAE Government Portal (u.ae)",
+   "url": "https://u.ae/en/information-and-services/education/internships",
+   "category": "internships",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "high_school",
+    "undergrad"
+   ],
+   "fields": [
+    "business",
+    "tech",
+    "science"
+   ],
+   "place": "United Arab Emirates",
+   "open_to": [
+    "United Arab Emirates"
+   ],
+   "min_age": 15,
+   "max_age": null,
+   "free": null,
+   "cost": "",
+   "summary": "Official hub for internships at government and semi-government bodies. Eligibility varies by organisation: some placements are Emirati-only and others accept residents. Students aged 15+ can intern with a school NOC (no-objection certificate) during academic breaks, and we found no 2027 dates yet.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "81a8a15130",
+   "title": "NYU Abu Dhabi University Prep Program (UPP)",
+   "organizer": "NYU Abu Dhabi",
+   "url": "https://nyuad.nyu.edu/en/apply/undergraduate/connect-with-us/university-prep-program.html",
+   "category": "internships",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "high_school"
+   ],
+   "fields": [
+    "science",
+    "tech",
+    "business",
+    "arts"
+   ],
+   "place": "United Arab Emirates",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": true,
+   "cost": "Free including materials and meals; transport and accommodation not provided",
+   "summary": "Free college-preparation program at NYU Abu Dhabi. It isn't an internship, but it offers a real university experience at no cost. The 2026 application has closed, and we found no 2027 dates or eligibility details.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "b5a5554ca1",
+   "title": "Volunteers.ae – UAE National Volunteer Platform",
+   "organizer": "Emirates Foundation / Ministry of Community Empowerment",
+   "url": "https://www.volunteers.ae",
+   "category": "volunteering",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "high_school"
+   ],
+   "fields": [
+    "business",
+    "science",
+    "tech",
+    "arts"
+   ],
+   "place": "United Arab Emirates",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": true,
+   "cost": "Free to register; age rules vary by listing",
+   "summary": "The national portal where UAE-based organizations post volunteer roles. Browse for roles with real responsibility, such as event organizing, project support or tutoring, and check each listing's age limit. No single deadline applies.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "f4823bfc41",
+   "title": "Dubai Cares – Volunteer Emirates",
+   "organizer": "Dubai Cares",
+   "url": "https://www.dubaicares.ae/volunteer/",
+   "category": "volunteering",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "high_school"
+   ],
+   "fields": [
+    "business",
+    "arts"
+   ],
+   "place": "United Arab Emirates",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": true,
+   "cost": "Free; first come, first served",
+   "summary": "A UAE education charity that runs volunteer editions through the year, such as school kit packing and school refurbishment. We found no 2027 edition listed, only 2025 ones, so check the page for new dates. Age minimums vary by edition and weren't confirmed.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "94f7514472",
+   "title": "Emirates Red Crescent Volunteering (Student Crescent)",
+   "organizer": "Emirates Red Crescent",
+   "url": "https://www.emiratesrc.ae",
+   "category": "volunteering",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "high_school"
+   ],
+   "fields": [
+    "science",
+    "business"
+   ],
+   "place": "United Arab Emirates",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": true,
+   "cost": "Free to register",
+   "summary": "Volunteer registration for humanitarian work such as relief, health awareness and psychological support. Sources mention a Student Crescent category for school-age volunteers, but we couldn't confirm age limits or current openings.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "815aa8aec2",
+   "title": "One Million Volunteer Hours (school-based initiative)",
+   "organizer": "UAE Ministry of Education",
+   "url": "https://gulfnews.com/uae/uae-launches-one-million-volunteer-hours-initiative-to-boost-student-and-parent-engagement-1.500454110",
+   "category": "volunteering",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "high_school"
+   ],
+   "fields": [
+    "tech",
+    "business",
+    "science"
+   ],
+   "place": "United Arab Emirates",
+   "open_to": [
+    "United Arab Emirates"
+   ],
+   "min_age": null,
+   "max_age": null,
+   "free": true,
+   "cost": "Free through your school",
+   "summary": "A national programme for K–12 students and parents that includes a digital and innovation volunteering category. Sign-up goes through your school, and the URL here is a news report, not an official page.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "b79f8b1c7b",
+   "title": "Hack Club (online teen coding and open-source community)",
+   "organizer": "Hack Club",
+   "url": "https://hackclub.com",
+   "category": "volunteering",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "high_school"
+   ],
+   "fields": [
+    "tech"
+   ],
+   "place": "Online",
+   "open_to": "any",
+   "min_age": 13,
+   "max_age": 18,
+   "free": true,
+   "cost": "Free",
+   "summary": "A global, free community for teen coders (ages 13–18) where members build and ship projects and contribute to open source. You can start or help lead a club, which builds leadership. The age range comes from an older 2020 source, and current programs and dates weren't confirmed.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "dc93ae7840",
+   "title": "DOE Science Undergraduate Laboratory Internships (SULI) – Summer 2027",
+   "organizer": "U.S. Department of Energy, Office of Science",
+   "url": "https://www.energy.gov/science/articles/discover-science-applications-open-summer-2027-undergraduate-internships",
+   "category": "internships",
+   "deadline": "2027-01-06",
+   "confirmed": true,
+   "levels": [
+    "undergrad"
+   ],
+   "fields": [
+    "science",
+    "tech"
+   ],
+   "place": "United States",
+   "open_to": [
+    "United States"
+   ],
+   "min_age": null,
+   "max_age": null,
+   "free": true,
+   "cost": "Paid internship; travel reimbursement may apply",
+   "summary": "Paid 10-week research internships at DOE national laboratories such as Fermilab. Applications close January 6, 2027 at 5:00 p.m. EST. Check the page for citizenship and residency rules.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "386f6c4d2a",
+   "title": "National Geographic Society Summer 2027 Internships",
+   "organizer": "National Geographic Society",
+   "url": "https://www.nationalgeographic.org/society/internships/",
+   "category": "internships",
+   "deadline": "2027-02-26",
+   "confirmed": false,
+   "levels": [
+    "undergrad"
+   ],
+   "fields": [
+    "science",
+    "business",
+    "arts"
+   ],
+   "place": "United States",
+   "open_to": [
+    "United States"
+   ],
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "Pay and eligibility not confirmed; check the organizer's page",
+   "summary": "Summer program running about June 7 to August 13, 2027 at the National Geographic Society. The application window was reported as January 18 to February 26, 2027, and it is not open yet. We did not verify the dates on the organizer's own page.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "5236eb1cfb",
+   "title": "NYC Citywide Summer Internship Program (SIP)",
+   "organizer": "NYC Department of Citywide Administrative Services",
+   "url": "https://www.nyc.gov/site/dcas/employment/internship-and-fellowships-summer-internship-program.page",
+   "category": "internships",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "grad",
+    "undergrad"
+   ],
+   "fields": [
+    "business",
+    "tech",
+    "science"
+   ],
+   "place": "United States",
+   "open_to": [
+    "United States"
+   ],
+   "min_age": null,
+   "max_age": null,
+   "free": true,
+   "cost": "No fee reported; positions are paid",
+   "summary": "Summer internships of up to 13 weeks across New York City agencies, which makes it a local option for students in the NYC area. A third-party guide expects 2027 postings between February and April 2027. No official 2027 deadline is published yet, and each agency sets its own.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "fde22850a3",
+   "title": "AEA Summer Program (economics)",
+   "organizer": "American Economic Association",
+   "url": "https://www.aeaweb.org/committees/AEASP/apply/2027",
+   "category": "research",
+   "deadline": "2027-01-31",
+   "confirmed": true,
+   "levels": [
+    "undergrad"
+   ],
+   "fields": [
+    "business"
+   ],
+   "place": "United States",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": true,
+   "cost": "Free; $3,250 stipend, travel, room and board covered",
+   "summary": "Eight-week summer program (May 31–July 23, 2027) that builds economics research skills and mentorship ties. Incomplete applications are not reviewed. We did not check the program's eligibility rules, so check them before applying.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "98d67f87d8",
+   "title": "MSK Engage",
+   "organizer": "Memorial Sloan Kettering Cancer Center",
+   "url": "https://www.mskcc.org/engage",
+   "category": "research",
+   "deadline": "2027-02-01",
+   "confirmed": true,
+   "levels": [
+    "undergrad"
+   ],
+   "fields": [
+    "science"
+   ],
+   "place": "United States",
+   "open_to": [
+    "United States"
+   ],
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "",
+   "summary": "Summer research internship (June 1–August 6, 2027) in New York City for NYC undergraduates who want a path into a PhD. Decisions go out April 1. We did not confirm the stipend or exact eligibility.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "fc397ffe0c",
+   "title": "NYU Tandon Undergraduate Summer Research Program",
+   "organizer": "NYU Tandon School of Engineering",
+   "url": "https://engineering.nyu.edu/research-innovation/student-research/undergraduate-summer-research-program",
+   "category": "research",
+   "deadline": "2027-02-07",
+   "confirmed": true,
+   "levels": [
+    "undergrad"
+   ],
+   "fields": [
+    "tech",
+    "science"
+   ],
+   "place": "United States",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "",
+   "summary": "Lab-based engineering and tech research in Brooklyn, NY, June 7–August 13, 2027. Applicants are notified by April 30, 2027. We did not confirm the stipend or whether non-NYU students are eligible.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "19e9409e38",
+   "title": "Columbia MRSEC REU (Materials Science)",
+   "organizer": "Columbia University MRSEC",
+   "url": "https://mrsec.columbia.edu/reu",
+   "category": "research",
+   "deadline": "2027-02-12",
+   "confirmed": false,
+   "levels": [
+    "undergrad"
+   ],
+   "fields": [
+    "science",
+    "tech"
+   ],
+   "place": "United States",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "",
+   "summary": "Summer REU in materials science research at Columbia in New York City. The page lists the Feb 12, 2027 deadline as anticipated and the program dates as tentative. NSF REUs usually require US citizenship or permanent residency, but we did not confirm this for this program.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "8842100af3",
+   "title": "Wharton Summer Program for Undergraduate Research (SPUR)",
+   "organizer": "University of Pennsylvania (CURF)",
+   "url": "https://curf.upenn.edu/content/wharton-summer-program-undergraduate-research",
+   "category": "research",
+   "deadline": "2027-03-19",
+   "confirmed": false,
+   "levels": [
+    "undergrad"
+   ],
+   "fields": [
+    "business"
+   ],
+   "place": "United States",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "",
+   "summary": "Independent business research project with a Wharton faculty advisor, open to US citizens and non-citizens. The page lists the deadline as tentative, and we found no stipend information.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "bbf6834e42",
+   "title": "DataHacks 2027",
+   "organizer": "Data Science Student Society (DS3) at UC San Diego",
+   "url": "https://datahacks.ds3ucsd.com/",
+   "category": "hackathons",
+   "deadline": "2026-12-21",
+   "confirmed": false,
+   "levels": [
+    "grad",
+    "undergrad"
+   ],
+   "fields": [
+    "tech",
+    "science",
+    "business"
+   ],
+   "place": "United States",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": true,
+   "cost": "Free to attend; meals and swag included (per a search summary)",
+   "summary": "A student-run data science hackathon in San Diego on Jan 16–17, 2027. We saw the Dec 21 deadline only in a search summary, not on the organizer's page, so confirm it there. It closes very soon.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "cd564d9e7a",
+   "title": "PennApps XXVII",
+   "organizer": "PennApps, University of Pennsylvania",
+   "url": "https://pennapps.com/",
+   "category": "hackathons",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "grad",
+    "high_school",
+    "undergrad"
+   ],
+   "fields": [
+    "tech",
+    "business"
+   ],
+   "place": "United States",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": true,
+   "cost": "Free per aggregator listings; confirm on official site",
+   "summary": "A large student-run hackathon in Philadelphia, listed for Feb 5–7, 2027. One aggregator gives a Jan 6 application deadline, but the official page showed only an Apply button, so check it directly.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "b4ce86fda3",
+   "title": "HackBU 2027",
+   "organizer": "HackBU, Binghamton University",
+   "url": "https://hackbu.org/",
+   "category": "hackathons",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "undergrad"
+   ],
+   "fields": [
+    "tech"
+   ],
+   "place": "United States",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "",
+   "summary": "A student-run hackathon at Binghamton University in New York, listed for Jan 30–31, 2027, with teams of up to four. We couldn't find a registration deadline or fee, so check the site.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "0124693b50",
+   "title": "Civic Hacks 2027",
+   "organizer": "Civic Hacks, Boston University",
+   "url": "https://civic-hacks.com/",
+   "category": "hackathons",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "grad",
+    "high_school",
+    "undergrad"
+   ],
+   "fields": [
+    "tech",
+    "business"
+   ],
+   "place": "United States",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": true,
+   "cost": "Admission listed as free for students",
+   "summary": "A civic-focused hackathon in Boston. Sources disagree on the dates (Feb 20–21 or Feb 27–28, 2027), and the site says 'coming soon'. Registration details haven't been posted.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "6a42ab5eb1",
+   "title": "Miami Business Case Competition",
+   "organizer": "University of Miami Herbert Business School",
+   "url": "https://www.mbs.miami.edu/undergraduate/student-experience/annual-case-competition.html",
+   "category": "hackathons",
+   "deadline": "2027-01-12",
+   "confirmed": false,
+   "levels": [
+    "undergrad"
+   ],
+   "fields": [
+    "business"
+   ],
+   "place": "United States",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "",
+   "summary": "A business case competition for teams of 3–4 undergraduates from the same business school, with the final on Feb 20, 2027. We took the Jan 12 team sign-up date from a search summary, so confirm it on the organizer's page. Fees and travel costs weren't stated.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "149090ed11",
+   "title": "Miami Herbert Annual Undergraduate Case Competition",
+   "organizer": "University of Miami Herbert Business School",
+   "url": "https://www.herbert.miami.edu/undergraduate/student-experience/annual-case-competition.html",
+   "category": "competitions",
+   "deadline": "2027-01-12",
+   "confirmed": true,
+   "levels": [
+    "undergrad"
+   ],
+   "fields": [
+    "business"
+   ],
+   "place": "United States",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "Entry fee not stated in what we found; check the page",
+   "summary": "Undergraduate business students from the US and abroad compete in teams. The semifinal written case runs Jan 18–27, and the final is Feb 20, 2027 in Coral Gables, FL.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "02b1bfb390",
+   "title": "SSAC First Pitch Case Competition",
+   "organizer": "MIT Sloan Sports Analytics Conference",
+   "url": "https://www.sloansportsconference.com/first-pitch-case-competition",
+   "category": "competitions",
+   "deadline": "2027-01-31",
+   "confirmed": true,
+   "levels": [
+    "grad",
+    "undergrad"
+   ],
+   "fields": [
+    "business",
+    "tech"
+   ],
+   "place": "United States",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "No extra fee if you hold an SSAC27 ticket; ticket price not checked",
+   "summary": "Teams of up to 3 students from the same university solve a sports analytics and business case. Registration opens Jan 4, and the finals are at the Boston conference on Feb 25–26, 2027.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "2055dc89a7",
+   "title": "Rice360 Undergraduate Global Health Technologies Design Competition",
+   "organizer": "Rice360 Institute for Global Health Technologies, Rice University",
+   "url": "https://rice360.rice.edu/design-competition",
+   "category": "competitions",
+   "deadline": "2027-02-15",
+   "confirmed": false,
+   "levels": [
+    "undergrad"
+   ],
+   "fields": [
+    "science",
+    "tech"
+   ],
+   "place": "United States",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "No entry fee found; unverified",
+   "summary": "Undergraduate teams design technical solutions to global health needs. The deadline comes from a search summary of the Rice page, not from my own check of it. The event is Apr 23, 2027 in Houston, with virtual participation options. Prizes start at $5,000.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "90f7664dfa",
+   "title": "International Business Ethics and Sustainability Case Competition (IBESCC)",
+   "organizer": "Loyola Marymount University, College of Business Administration",
+   "url": "https://cba.lmu.edu/centers/ibes/eventsprograms/ibescc/",
+   "category": "competitions",
+   "deadline": "2027-01-15",
+   "confirmed": true,
+   "levels": [
+    "undergrad"
+   ],
+   "fields": [
+    "business"
+   ],
+   "place": "Online",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "Fees not found; check the page",
+   "summary": "This virtual case competition focuses on business ethics and sustainability. It is capped at 20 teams, so register early. We did not verify the eligibility rules for US undergraduates.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "13bccc8b60",
+   "title": "NOAA Hollings Undergraduate Scholarship",
+   "organizer": "NOAA Office of Education",
+   "url": "https://www.noaa.gov/office-education/hollings-scholarship/prospective",
+   "category": "fellowships",
+   "deadline": "2027-01-31",
+   "confirmed": true,
+   "levels": [
+    "undergrad"
+   ],
+   "fields": [
+    "science",
+    "tech"
+   ],
+   "place": "United States",
+   "open_to": [
+    "United States"
+   ],
+   "min_age": null,
+   "max_age": null,
+   "free": true,
+   "cost": "No application fee listed",
+   "summary": "A scholarship for US citizen undergrads in their sophomore year, or the equivalent. It includes a paid summer internship at a NOAA facility. It requires a 3.0 GPA and an expected bachelor's graduation between December 2028 and August 2029.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "766a27b321",
+   "title": "Barry Goldwater Scholarship",
+   "organizer": "Barry Goldwater Scholarship & Excellence in Education Foundation",
+   "url": "https://goldwaterscholarship.gov/students/nomination/",
+   "category": "fellowships",
+   "deadline": "2027-01-29",
+   "confirmed": false,
+   "levels": [
+    "undergrad"
+   ],
+   "fields": [
+    "science",
+    "tech"
+   ],
+   "place": "United States",
+   "open_to": [
+    "United States"
+   ],
+   "min_age": null,
+   "max_age": null,
+   "free": true,
+   "cost": "No application fee found",
+   "summary": "A national scholarship for sophomores and juniors planning research careers in STEM. Students must be nominated by their college. The official site says the deadline is the last Friday in January, which we calculate as Jan 29, 2027. Campus deadlines are earlier, and we did not see the exact 2027 date on the organizer's page.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "ba779c0c30",
+   "title": "hackNY Fellows Program (NYC)",
+   "organizer": "hackNY",
+   "url": "https://hackny.org/fellows-program",
+   "category": "fellowships",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "grad",
+    "undergrad"
+   ],
+   "fields": [
+    "tech"
+   ],
+   "place": "United States",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": false,
+   "cost": "Program fee listed as $5,300; may be outdated",
+   "summary": "A New York City nonprofit program for current students. Fellows do a paid tech internship over about 10 summer weeks and join a community and mentoring network. The 2027 deadlines are not published on the pages we saw, and the fee may be out of date. Check with hackNY before applying.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "ab43f325b5",
+   "title": "Nicholas Bonito Scholarship for Entrepreneurs",
+   "organizer": "Nicholas Bonito Scholarship",
+   "url": "https://finance.yahoo.com/small-business/articles/nicholas-bonito-scholarship-entrepreneurs-announces-205000395.html",
+   "category": "fellowships",
+   "deadline": "2027-03-15",
+   "confirmed": false,
+   "levels": [
+    "undergrad"
+   ],
+   "fields": [
+    "business"
+   ],
+   "place": "Online",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "",
+   "summary": "A scholarship for undergrads interested in entrepreneurship, business leadership or innovation. The deadline comes from a press release, not the organizer's own page, and we could not confirm eligibility or cost. Check the organizer's site before applying.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "bfcda7c7c5",
+   "title": "ISACA 2027 Student Summit",
+   "organizer": "ISACA",
+   "url": "https://www.isaca.org/training-and-events/conferences/student-summit",
+   "category": "conferences",
+   "deadline": "2027-02-22",
+   "confirmed": true,
+   "levels": [
+    "grad",
+    "undergrad"
+   ],
+   "fields": [
+    "business",
+    "tech"
+   ],
+   "place": "Online",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": true,
+   "cost": "Free for ISACA student members; membership may cost about $10 or more",
+   "summary": "A free two-day online summit on February 25–26, 2027, covering digital trust, cybersecurity and early careers for students and new grads. Register by February 22.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "230fa81a33",
+   "title": "Sesi Midwest Entrepreneurship Conference & Skandalaris Business Plan Competition 2027",
+   "organizer": "Eastern Michigan University, Center for Entrepreneurship",
+   "url": "https://www.emich.edu/cob/centers-institutes/cfe/sesi.php",
+   "category": "conferences",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "grad",
+    "high_school",
+    "undergrad"
+   ],
+   "fields": [
+    "business"
+   ],
+   "place": "United States",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": true,
+   "cost": "Free; registration required",
+   "summary": "Free half-day regional entrepreneurship conference at a Michigan university (April 2, 2027), with a business plan competition. It's a good way to meet local founders and mentors. No registration deadline was found.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "e660c59046",
+   "title": "2027 (Doing) Business For Good Summit",
+   "organizer": "Business for Good San Diego",
+   "url": "https://businessforgoodsd.org/annual-summit/",
+   "category": "conferences",
+   "deadline": "2027-03-04",
+   "confirmed": false,
+   "levels": [
+    "grad",
+    "undergrad"
+   ],
+   "fields": [
+    "business"
+   ],
+   "place": "United States",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": false,
+   "cost": "$25 student ticket; .edu email required",
+   "summary": "Local San Diego summit (March 4, 2027) on socially responsible business, with a discounted student ticket. Tickets are sold online until the event day unless sold out.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "3762bffd17",
+   "title": "SACNAS National Diversity in STEM Conference 2027 (undergraduate travel scholarships)",
+   "organizer": "SACNAS",
+   "url": "https://www.sacnas.org/",
+   "category": "conferences",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "grad",
+    "undergrad"
+   ],
+   "fields": [
+    "science",
+    "tech"
+   ],
+   "place": "United States",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "Scholarship may cover registration, travel and shared lodging; details unconfirmed",
+   "summary": "Large STEM diversity conference (Oct 28–30, 2027, Kansas City) with travel scholarships for selected undergraduates. The 2027 application dates weren't found, and the URL is the organizer's home page, so look for the current scholarship page.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "71718c8d49",
+   "title": "National Conferences on Undergraduate Research (NCUR) 2027",
+   "organizer": "Council on Undergraduate Research",
+   "url": "https://www.cur.org/events-services/ncur/",
+   "category": "conferences",
+   "deadline": "2027-03-05",
+   "confirmed": false,
+   "levels": [
+    "undergrad"
+   ],
+   "fields": [
+    "science",
+    "tech",
+    "business",
+    "arts"
+   ],
+   "place": "United States",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": false,
+   "cost": "Registration fee applies; early-bird deadline Jan 29, 2027; fee amount not found",
+   "summary": "Multidisciplinary undergraduate research conference in Grand Rapids, MI (April 12–14, 2027) for presenting and networking. Many universities offer travel grants for it, so ask your school's undergraduate research office. Registration closes March 5, 2027, per search results.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "969ac34876",
+   "title": "MBZUAI Global Research Internship Program (MGRIP, formerly UGRIP) 2027",
+   "organizer": "Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)",
+   "url": "https://www.mbzuai.ac.ae/ugrip",
+   "category": "internships",
+   "deadline": "2027-02-28",
+   "confirmed": false,
+   "levels": [
+    "grad",
+    "undergrad"
+   ],
+   "fields": [
+    "science",
+    "tech"
+   ],
+   "place": "United Arab Emirates",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": true,
+   "cost": "Reported as fully funded with a stipend; confirm on the official page",
+   "summary": "A four-week AI and STEM research internship at the Abu Dhabi campus, reportedly 7 June to 2 July 2027. The 28 Feb 2027 close and 1 Jan 2027 opening come only from third-party sites, so confirm them on the MBZUAI page. Applicants are reportedly in their penultimate year, and the 2025 cycle admitted about 4%.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "d791a942cd",
+   "title": "ADIA Lab Internship",
+   "organizer": "ADIA Lab (Abu Dhabi Investment Authority)",
+   "url": "https://www.adialab.ae/internships",
+   "category": "internships",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "grad",
+    "undergrad"
+   ],
+   "fields": [
+    "business",
+    "science",
+    "tech"
+   ],
+   "place": "United Arab Emirates",
+   "open_to": "any",
+   "min_age": 18,
+   "max_age": null,
+   "free": null,
+   "cost": "",
+   "summary": "A research internship in data science, AI, machine learning and HPC, with interns based in Abu Dhabi and mentored mostly online by fellows. We found no dates for a 2027 cycle, so check the page for when it opens. The 18+ age rule comes from the 2025 listing, and we couldn't confirm that undergraduates are eligible.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "ee3dcd0482",
+   "title": "ADNOC Internship Program",
+   "organizer": "ADNOC",
+   "url": "https://jobs.adnoc.ae/us/en/Internship-program",
+   "category": "internships",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "undergrad"
+   ],
+   "fields": [
+    "science",
+    "business",
+    "tech"
+   ],
+   "place": "United Arab Emirates",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "",
+   "summary": "An internship at the UAE's national energy company for undergraduates who have finished two years of full-time study. Fourth-year students get priority, and the page lists a minimum GPA of 2.8. The page is undated and shows no 2027 deadline, so check it for the current cycle. We couldn't confirm that applicants of all nationalities are eligible, so check that on the page.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "2a9f2339e8",
+   "title": "Masdar Summer and Winter Internships (engineering, IT, finance, sustainability)",
+   "organizer": "Masdar (Abu Dhabi Future Energy Company)",
+   "url": "https://jobs.smartrecruiters.com/masdar/744000099478853",
+   "category": "internships",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "undergrad"
+   ],
+   "fields": [
+    "science",
+    "tech",
+    "business"
+   ],
+   "place": "United Arab Emirates",
+   "open_to": [
+    "United Arab Emirates"
+   ],
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "",
+   "summary": "Masdar runs internships in clean energy, sustainability, IT, finance and procurement. Past postings were for third- or fourth-year students at UAE universities, or students abroad with a valid UAE visa, with a minimum GPA of about 3.0. The link is the 2026 summer posting, which is closed. We found no 2027 dates, so watch Masdar's SmartRecruiters page for 2027 postings.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "ad3e4afa41",
+   "title": "NYU Abu Dhabi Summer Research Program for Visiting Undergraduates (SURP)",
+   "organizer": "NYU Abu Dhabi",
+   "url": "https://nyuad.nyu.edu/en/academics/undergraduate/visiting-students/visiting-undergraduate-research.html",
+   "category": "research",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "undergrad"
+   ],
+   "fields": [
+    "science",
+    "tech"
+   ],
+   "place": "United Arab Emirates",
+   "open_to": [
+    "United Arab Emirates"
+   ],
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "",
+   "summary": "Faculty-led, in-person summer research on the NYUAD campus. It is open to full-time undergraduates at UAE-based universities. Only 2026 dates (closed 27 Feb 2026) are published, so the 2027 deadline is unknown. Check the page in early 2027.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "4457a6be59",
+   "title": "Khalifa University Visiting Undergraduate Research Program",
+   "organizer": "Khalifa University",
+   "url": "https://www.ku.ac.ae/outreach-program/visiting-undergraduate-student-research-experience",
+   "category": "research",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "undergrad"
+   ],
+   "fields": [
+    "science",
+    "tech"
+   ],
+   "place": "United Arab Emirates",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "",
+   "summary": "A 6–8 week research project with a Khalifa University faculty member, for junior and senior science or engineering students at other universities. A recommendation letter and an interview are required. Only 2026 dates are published, so the 2027 deadline is unknown.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "d8ab9099a2",
+   "title": "Emerging Talent Internship Programme – Business Services (Dubai)",
+   "organizer": "Clyde & Co",
+   "url": "https://careers.clydeco.com/en/early-careers/united-arab-emirates/emerging-talent-internship-programme-business-services/",
+   "category": "research",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "undergrad"
+   ],
+   "fields": [
+    "business"
+   ],
+   "place": "United Arab Emirates",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "",
+   "summary": "An internship in a global law firm's Dubai business services functions, including HR, Finance and Business Development. The listing says applications are open. We couldn't confirm the deadline, eligibility or pay, so check the page.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "d9a2fd2bef",
+   "title": "UAE Hackathon (University Students track)",
+   "organizer": "UAE Telecommunications and Digital Government Regulatory Authority (TDRA)",
+   "url": "https://hackathon.ae/en/FAQs",
+   "category": "hackathons",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "undergrad"
+   ],
+   "fields": [
+    "tech",
+    "business",
+    "science"
+   ],
+   "place": "United Arab Emirates",
+   "open_to": [
+    "United Arab Emirates"
+   ],
+   "min_age": 18,
+   "max_age": 25,
+   "free": null,
+   "cost": "Cost not stated; needs UAE PASS and Emirates ID",
+   "summary": "National government-run hackathon with a university track for ages 18–25. Teams have 2–7 members. We found no 2027 dates or registration deadline, so check the site and hackathon@tdra.gov.ae.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "44f9494656",
+   "title": "HumAIne AI Hackathon",
+   "organizer": "HumAIne",
+   "url": "https://humaine.ae/",
+   "category": "hackathons",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "high_school",
+    "undergrad"
+   ],
+   "fields": [
+    "tech",
+    "science"
+   ],
+   "place": "United Arab Emirates",
+   "open_to": [
+    "United Arab Emirates"
+   ],
+   "min_age": null,
+   "max_age": null,
+   "free": true,
+   "cost": "Stated as 100% free",
+   "summary": "UAE-based 48-hour AI build event for high school and university students. The next edition is listed as 'to be announced' with no dates yet, so watch the site.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "9088399e42",
+   "title": "Syntax Summit 2027",
+   "organizer": "Syntax Summit (listed on Devpost and Internshala)",
+   "url": "https://internshala.com/competitions/syntax-summit-2027-2/",
+   "category": "hackathons",
+   "deadline": "2027-01-14",
+   "confirmed": false,
+   "levels": [
+    "grad",
+    "high_school",
+    "undergrad"
+   ],
+   "fields": [
+    "tech"
+   ],
+   "place": "Online",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "Not confirmed; check the Devpost page",
+   "summary": "International online hackathon where students design and build their own Domain-Specific Language. The Jan 14, 2027 deadline comes from a listing, not the organizer's own page, so verify it on Devpost.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "8705229b86",
+   "title": "MLH Global Hack Week",
+   "organizer": "Major League Hacking (MLH)",
+   "url": "https://ghw.mlh.com/events/season-launch",
+   "category": "hackathons",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "grad",
+    "high_school",
+    "undergrad"
+   ],
+   "fields": [
+    "tech"
+   ],
+   "place": "Online",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": true,
+   "cost": "Described as 100% free for anyone",
+   "summary": "Recurring free online hack weeks with workshops and build challenges, and a good way to meet other student builders. We found no specific 2027 event dates, so check the site for the next one.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "3565e5c81d",
+   "title": "Sharjah Entrepreneurship Festival (SEF 2027) Pitch Competition",
+   "organizer": "Sharjah Entrepreneurship Festival (Sheraa)",
+   "url": "https://sharjahef.com/pitch-competition",
+   "category": "competitions",
+   "deadline": "2026-12-20",
+   "confirmed": false,
+   "levels": [
+    "grad",
+    "undergrad"
+   ],
+   "fields": [
+    "business",
+    "tech"
+   ],
+   "place": "United Arab Emirates",
+   "open_to": [
+    "United Arab Emirates"
+   ],
+   "min_age": null,
+   "max_age": null,
+   "free": true,
+   "cost": "Application reported free; finalists must pitch in person in Sharjah",
+   "summary": "Ten UAE-registered startups pitch live at the festival on 30–31 January 2027 for AED 200,000 in equity-free grants. It is aimed at startups rather than students, so it suits undergrads who already run a registered venture. Press coverage gives 20 Dec 2026, but one source mentions 8 Jan 2027, so check the organizer page.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "f8bb565aed",
+   "title": "Global Student Entrepreneur Awards (GSEA) – UAE National Competition",
+   "organizer": "Entrepreneurs' Organization (EO) Dubai Chapter",
+   "url": "https://eonetwork.org/gsea/competitions/",
+   "category": "competitions",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "grad",
+    "undergrad"
+   ],
+   "fields": [
+    "business"
+   ],
+   "place": "United Arab Emirates",
+   "open_to": [
+    "United Arab Emirates"
+   ],
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "",
+   "summary": "National round for enrolled students who run a real business. The 2026 UAE deadline was 28 Feb 2026, and we found no 2027 dates yet. Past rules required the business to be at least 6 months old with some revenue or investment.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "1634ba4f3e",
+   "title": "EF Hult Prize (Campus and Regional Rounds)",
+   "organizer": "Hult Prize Foundation",
+   "url": "https://www.hultprize.org/register",
+   "category": "competitions",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "grad",
+    "undergrad"
+   ],
+   "fields": [
+    "business",
+    "tech"
+   ],
+   "place": "Online",
+   "open_to": "any",
+   "min_age": 18,
+   "max_age": null,
+   "free": null,
+   "cost": "",
+   "summary": "Student social-enterprise competition for teams of 2–4 enrolled degree students aged 18+ by 28 Feb 2027, with a US$1M prize for the winner. The official page showed registration closed for the 2025–26 cycle and gave no UAE-specific dates. Ask your university's entrepreneurship office whether it hosts a campus round.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "98306fa284",
+   "title": "Tahnoon bin Zayed Scholarship in AI Excellence",
+   "organizer": "Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)",
+   "url": "https://mbzuai.ac.ae/the-sheikh-tahnoon-bin-zayed-scholarship-in-ai-excellence-at-mbzuai/",
+   "category": "fellowships",
+   "deadline": "2027-02-01",
+   "confirmed": true,
+   "levels": [
+    "undergrad"
+   ],
+   "fields": [
+    "tech",
+    "science"
+   ],
+   "place": "United Arab Emirates",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": true,
+   "cost": "No application cost found; scholarship is merit-based and covers study",
+   "summary": "Merit-based scholarship for admitted MBZUAI undergraduates in Abu Dhabi. It considers STEM competitions, entrepreneurship, arts and community work, and you must be admitted first. The Regular Decision deadline is 1 Feb 2027; the Early Action deadline of 1 Nov 2026 has passed.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "39bea89dc3",
+   "title": "Dubai Future Solutions – Prototypes for Humanity",
+   "organizer": "Dubai Future Foundation",
+   "url": "https://www.dubaifuture.ae/",
+   "category": "fellowships",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "grad",
+    "undergrad"
+   ],
+   "fields": [
+    "science",
+    "tech",
+    "business"
+   ],
+   "place": "United Arab Emirates",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "",
+   "summary": "Dubai Future Foundation's annual summit and ventures programme invites university students, graduates and researchers from all disciplines to showcase prototypes. We couldn't find a closing date or cost, and the link goes to the organizer's homepage, not the programme page. Check there for the current application window.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "aa60a1de98",
+   "title": "Abu Dhabi Sustainability Week (ADSW) 2027",
+   "organizer": "Masdar / Abu Dhabi Sustainability Week",
+   "url": "https://abudhabisustainabilityweek.com/en/adsw/adsw-2027",
+   "category": "conferences",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "grad",
+    "undergrad"
+   ],
+   "fields": [
+    "science",
+    "business",
+    "tech"
+   ],
+   "place": "United Arab Emirates",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "Student ticket terms not found; check the official page",
+   "summary": "A major sustainability, energy and policy summit at ADNEC in Abu Dhabi, 10–14 January 2027. The official page offers a register-interest form. We found no confirmed student ticket, volunteer or travel-grant terms or deadline, so check the site soon because the event is under a month away.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "0f7c979586",
+   "title": "Youth 4 Sustainability (Y4S) Future Sustainability Leaders 2027 Programme",
+   "organizer": "Youth 4 Sustainability (Abu Dhabi Future Energy Company – Masdar)",
+   "url": "https://www.y4s.ae",
+   "category": "conferences",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "grad",
+    "undergrad"
+   ],
+   "fields": [
+    "science",
+    "business",
+    "tech"
+   ],
+   "place": "United Arab Emirates",
+   "open_to": "any",
+   "min_age": 19,
+   "max_age": 35,
+   "free": null,
+   "cost": "",
+   "summary": "A year-long Abu Dhabi programme for university students and young professionals aged 19–35, with volunteering and exposure to global leaders. Secondary reports say 2027 applications closed 30 November 2026, so it is probably closed. Check y4s.ae for any extension or next intake.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "46fb9b029b",
+   "title": "TechNext AI & Cybersecurity Summit Dubai 2027",
+   "organizer": "TechNext Summits (listed on infosec-conferences.com)",
+   "url": "https://infosec-conferences.com/event/20270206-technext-ai-and-cybersecurity-summit-dubai-2027/",
+   "category": "conferences",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "grad",
+    "undergrad"
+   ],
+   "fields": [
+    "tech"
+   ],
+   "place": "United Arab Emirates",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "Listing says registration is free; student eligibility unconfirmed",
+   "summary": "A one-day AI and cybersecurity conference and exhibition in Dubai, listed for around 6 February 2027. This is an aggregator listing, not the organizer's page, so verify the date, free registration and whether students can attend before you plan around it.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "14c1641ddc",
+   "title": "GFSD Graduate Fellowship in STEM Diversity (2027 cycle)",
+   "organizer": "GFSD (Graduate Fellowships for STEM Diversity)",
+   "url": "https://stemfellowships.org/applicants/",
+   "category": "fellowships",
+   "deadline": "2027-01-31",
+   "confirmed": true,
+   "levels": [
+    "grad"
+   ],
+   "fields": [
+    "science",
+    "tech"
+   ],
+   "place": "United States",
+   "open_to": [
+    "United States"
+   ],
+   "min_age": null,
+   "max_age": null,
+   "free": true,
+   "cost": "No application fee found",
+   "summary": "Multi-year STEM graduate fellowship with an annual award of about $20,000, plus paid internship opportunities with sponsor employers. It is open to U.S. citizens pursuing graduate study at GFSD partner universities. Check the field and eligibility details on the organizer page.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "70c3de98ac",
+   "title": "BARD Graduate Student Fellowship (U.S. and Israel)",
+   "organizer": "BARD (U.S.-Israel Binational Agricultural Research and Development Fund)",
+   "url": "https://www2.fundsforngos.org/fellowships/submit-applications-for-graduate-student-fellowships-us-israel/",
+   "category": "fellowships",
+   "deadline": "2027-01-15",
+   "confirmed": false,
+   "levels": [
+    "grad"
+   ],
+   "fields": [
+    "science"
+   ],
+   "place": "United States",
+   "open_to": [
+    "United States"
+   ],
+   "min_age": null,
+   "max_age": null,
+   "free": true,
+   "cost": "No application fee found",
+   "summary": "For Ph.D. students in agricultural research. It pays up to $1,500 per month for living expenses and $2,000 for travel. The date comes from an aggregator, not BARD's own page, so confirm the date, eligibility and whether the fellowship is hosted in the U.S. before applying.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "135060dc6f",
+   "title": "Founder Institute New York (startup pre-accelerator)",
+   "organizer": "Founder Institute",
+   "url": "https://fi.co/apply/new_york/canvas",
+   "category": "fellowships",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "grad"
+   ],
+   "fields": [
+    "business",
+    "tech"
+   ],
+   "place": "United States",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "Application free; program tuition not confirmed",
+   "summary": "A 10-week startup-building program for early-stage founders in New York. The application is free with no equity commitment at the application stage, but we found no published 2027 dates and did not confirm tuition or whether it is open to students under 18. Check the page for current cohort dates and costs.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "1004ad9bed",
+   "title": "AEA Summer Economics Fellows Program 2027",
+   "organizer": "American Economic Association",
+   "url": "https://www.aeaweb.org/news/2027-summer-economics-fellows-program",
+   "category": "research",
+   "deadline": "2027-02-01",
+   "confirmed": true,
+   "levels": [
+    "grad"
+   ],
+   "fields": [
+    "business"
+   ],
+   "place": "United States",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": true,
+   "cost": "No application fee found; fellows are placed in paid summer research roles.",
+   "summary": "Places senior economics PhD students in summer research roles at sponsors such as the Fed Board, the Census Bureau and regional Federal Reserve Banks. Applicants submit a CV and a one-page research description.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "7156e4c3d7",
+   "title": "NIH Summer Internship Program (SIP) 2027",
+   "organizer": "National Institutes of Health",
+   "url": "https://www.training.nih.gov/amgenscholars",
+   "category": "research",
+   "deadline": "2027-01-26",
+   "confirmed": true,
+   "levels": [
+    "grad",
+    "undergrad"
+   ],
+   "fields": [
+    "science"
+   ],
+   "place": "United States",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": true,
+   "cost": "No fee found; the internship is paid.",
+   "summary": "Full-time, in-person lab research in the NIH Intramural Research Program from May 10 to Aug 31, 2027. The official page gives a noon ET deadline. Third-party sites give a different date and some say graduating seniors only, so check eligibility on the official page.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "84bc5fdcd9",
+   "title": "ORNL Research Student Internships (Summer 2027)",
+   "organizer": "Oak Ridge National Laboratory",
+   "url": "https://www.ornl.gov/internships/graduate-students/",
+   "category": "research",
+   "deadline": "2027-02-25",
+   "confirmed": false,
+   "levels": [
+    "grad",
+    "undergrad"
+   ],
+   "fields": [
+    "science",
+    "tech"
+   ],
+   "place": "United States",
+   "open_to": "any",
+   "min_age": 18,
+   "max_age": null,
+   "free": true,
+   "cost": "Paid, mentored internship; no fee found.",
+   "summary": "Paid, mentored research internship at a DOE national lab that accepts graduate students. We saw the Feb 25, 2027 date only in a secondary listing, so confirm it on ORNL's page. Eligibility rules, including how recently you finished a degree, apply.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "ba07a1ab90",
+   "title": "NBER Graduate Fellowships on Consumer Financial Management",
+   "organizer": "National Bureau of Economic Research",
+   "url": "https://www.nber.org/calls-papers-and-proposals/graduate-fellowships-consumer-financial-management",
+   "category": "research",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "grad"
+   ],
+   "fields": [
+    "business"
+   ],
+   "place": "United States",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": true,
+   "cost": "No application fee found.",
+   "summary": "NBER fellowship call for doctoral students in economics and related fields. A search snippet gave a January 2027 close, but we couldn't verify the exact date or eligibility on the call page, so check it.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "8a3df14851",
+   "title": "DOE Office of Science Graduate Student Research (SCGSR) Program",
+   "organizer": "U.S. Department of Energy Office of Science",
+   "url": "https://science.osti.gov/wdts/scgsr/Key-Dates",
+   "category": "research",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "grad"
+   ],
+   "fields": [
+    "science",
+    "tech"
+   ],
+   "place": "United States",
+   "open_to": [
+    "United States"
+   ],
+   "min_age": null,
+   "max_age": null,
+   "free": true,
+   "cost": "No application fee; awards fund research at DOE labs, including Brookhaven in NY.",
+   "summary": "Funds PhD students to do part of their thesis research at a DOE national lab, including Brookhaven in Long Island. We found only 2026 solicitation dates, so check the Key Dates page for the next cycle. Applicants must be U.S. citizens or permanent residents.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "f835f3b3c3",
+   "title": "APAP|NYC 2027 Student Volunteer Program",
+   "organizer": "Association of Performing Arts Professionals (APAP)",
+   "url": "https://form.jotform.com/261266220939156",
+   "category": "conferences",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "grad",
+    "undergrad"
+   ],
+   "fields": [
+    "arts",
+    "business"
+   ],
+   "place": "United States",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": true,
+   "cost": "Free registration for volunteers; travel and lodging not covered (discounted hotel rates)",
+   "summary": "Full-time undergraduate, graduate and doctoral students volunteer at APAP|NYC (New York, Jan 15–19, 2027) in exchange for complimentary registration. The volunteer form shows no deadline, so confirm the date and any hour requirement with programs@apap365.org soon, since the conference is a month away.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "fc6a39e124",
+   "title": "Goldman Sachs 2027 Summer Associate Program",
+   "organizer": "Goldman Sachs",
+   "url": "https://www.goldmansachs.com/careers/students/programs-and-internships/americas/summer-associate-program",
+   "category": "internships",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "grad"
+   ],
+   "fields": [
+    "business"
+   ],
+   "place": "United States",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": true,
+   "cost": "No application fee; paid internship",
+   "summary": "Nine- to ten-week summer internship for advanced-degree students (MBA, PhD, JD, MD, LLM), with 2027 roles posted in New York, San Francisco and other cities. Goldman publishes no fixed deadline we could confirm, and postings can close once filled, so apply early. Applicants can apply to at most 4 business/location combinations.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "5fb85910ad",
+   "title": "Federal Pathways Internship Program (graduate students)",
+   "organizer": "U.S. Office of Personnel Management / USAJOBS",
+   "url": "https://www.opm.gov/policy-data-oversight/hiring-information/students-recent-graduates/",
+   "category": "internships",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "grad",
+    "undergrad"
+   ],
+   "fields": [
+    "business",
+    "science",
+    "tech"
+   ],
+   "place": "United States",
+   "open_to": [
+    "United States"
+   ],
+   "min_age": null,
+   "max_age": null,
+   "free": true,
+   "cost": "Free to apply; paid federal positions",
+   "summary": "Paid federal agency internships for current students, posted on USAJOBS by each agency. Summer postings typically appear December to February, and each posting has its own deadline. Applicants generally need U.S. citizenship.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "1820e80ced",
+   "title": "RASC-AL 2027 Student Design Challenge",
+   "organizer": "NASA / National Institute of Aerospace",
+   "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-competition-invites-students-to-help-imagine-a-future-enabled-by-lunar-technologies/",
+   "category": "competitions",
+   "deadline": "2027-02-24",
+   "confirmed": true,
+   "levels": [
+    "grad",
+    "undergrad"
+   ],
+   "fields": [
+    "science",
+    "tech"
+   ],
+   "place": "United States",
+   "open_to": [
+    "United States"
+   ],
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "Entry cost not stated; each finalist team receives $7,500",
+   "summary": "U.S.-based university teams submit lunar South Pole mission concepts, with graduate-level teams eligible. Finalists present at the RASC-AL Forum in Cocoa Beach, Florida, June 7-10, 2027. A notice of intent reportedly was due Oct 13, 2026 (secondary source), so check the official RASC-AL site to see if late entry is possible.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "c1fcb19c72",
+   "title": "Rice Business Plan Competition 2027",
+   "organizer": "Rice University (Rice Business / Alliance for Entrepreneurship)",
+   "url": "https://business.rice.edu/event/rice-business-plan-competition",
+   "category": "competitions",
+   "deadline": "2027-01-29",
+   "confirmed": false,
+   "levels": [
+    "grad",
+    "undergrad"
+   ],
+   "fields": [
+    "business",
+    "science",
+    "tech"
+   ],
+   "place": "United States",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "Entry fee not confirmed; check official site",
+   "summary": "Startup pitch competition for student-led ventures, held in person in Houston in April 2027, with large cash prizes. The Jan 29, 2027 deadline comes only from third-party aggregators. Rice's own page showed only the 2026 deadline (Jan 31, 2026), so confirm it with Rice.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "020060fe8f",
+   "title": "UMSL Student Pitch Competition 2027",
+   "organizer": "University of Missouri-St. Louis, College of Business Administration",
+   "url": "https://www.umsl.edu/business/departments/eic/undergrad/concept.html",
+   "category": "competitions",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "grad",
+    "undergrad"
+   ],
+   "fields": [
+    "business"
+   ],
+   "place": "United States",
+   "open_to": [
+    "United States"
+   ],
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "",
+   "summary": "Local pitch competition for UMSL undergraduate and graduate student teams, with grant prizes. It takes place March 9, 2027, 12-3 PM, and the search snippet gave no deadline or entry fee. It appears to be limited to UMSL students.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "a756648c94",
+   "title": "Princeton Three Minute Thesis 2027",
+   "organizer": "Princeton University Graduate School",
+   "url": "https://gradschool.princeton.edu/news/2026/application-opens-2027-princeton-three-minute-thesis",
+   "category": "competitions",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "grad"
+   ],
+   "fields": [
+    "science",
+    "tech",
+    "arts"
+   ],
+   "place": "United States",
+   "open_to": [
+    "United States"
+   ],
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "",
+   "summary": "Research-communication competition where graduate students explain their research in three minutes. Preliminary rounds are Feb 1-12, 2027, in person. It is open to Princeton graduate students only, and no application deadline was found.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "5f506137d8",
+   "title": "MBZUAI Graduate Research Fellowship (Aspire)",
+   "organizer": "Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)",
+   "url": "https://mbzuai.ac.ae/graduate-research-fellowship/",
+   "category": "fellowships",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "grad"
+   ],
+   "fields": [
+    "tech",
+    "science"
+   ],
+   "place": "United Arab Emirates",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "",
+   "summary": "Short-term research placements of up to three months with MBZUAI faculty, open to master's students and pre-doctoral researchers. The page we found gave no deadline and a flexible start date, so check the application form.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "874e485927",
+   "title": "MBZUAI Graduate Scholarship (MSc/PhD, 2027 intake)",
+   "organizer": "Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)",
+   "url": "https://mbzuai.ac.ae/study/graduate-admission-process/",
+   "category": "fellowships",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "grad"
+   ],
+   "fields": [
+    "tech",
+    "science"
+   ],
+   "place": "United Arab Emirates",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": true,
+   "cost": "Application fee not verified; scholarship reported as fully funded",
+   "summary": "The main round closed on 15 Dec 2026. A third-party source lists later windows, such as 22 Jan 2027 for Computational Biology, but we couldn't confirm them on the official page, so check which programs are still open.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "21aedb5965",
+   "title": "Hub71 Access Programme (Abu Dhabi startup accelerator)",
+   "organizer": "Hub71",
+   "url": "https://www.hub71.com",
+   "category": "fellowships",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "grad"
+   ],
+   "fields": [
+    "business",
+    "tech"
+   ],
+   "place": "United Arab Emirates",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "No application fee reported; the cash support is taken as equity (SAFE note)",
+   "summary": "A 12-month Abu Dhabi accelerator with in-kind support and cash. Founders must be willing to relocate to Abu Dhabi. An aggregator lists a February 2027 deadline for Cohort 21, but we didn't see it on Hub71's own page.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "01ae082e7f",
+   "title": "Khalifa University Graduate Scholarship (Fall 2027 MSc/PhD)",
+   "organizer": "Khalifa University",
+   "url": "https://www.ku.ac.ae",
+   "category": "fellowships",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "grad"
+   ],
+   "fields": [
+    "science",
+    "tech",
+    "business"
+   ],
+   "place": "United Arab Emirates",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "",
+   "summary": "Khalifa University's graduate programs reportedly offer funded master's and PhD places in the UAE. Third-party guides suggest a window around early March, but we couldn't verify any dates or funding terms from the university.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "e5fa225bc3",
+   "title": "4th International Conference on Advancing Sustainable Futures (ICASF 2027)",
+   "organizer": "Abu Dhabi University",
+   "url": "https://www.adu.ac.ae/icasf",
+   "category": "conferences",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "grad"
+   ],
+   "fields": [
+    "business",
+    "science"
+   ],
+   "place": "United Arab Emirates",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": false,
+   "cost": "General registration about US$450; no student rate found",
+   "summary": "Hosted by a UAE university, with a Doctoral Colloquium where doctoral students are encouraged to submit papers, and graduate students can present early research. The sources disagree on dates (13–15 Jan or 3–4 Feb 2027). The early-bird deadline of 30 Sep 2026 has passed, and we found no confirmed later deadline, so check the official page.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "386b3b72b9",
+   "title": "Discover Emirates Group Internship Programme",
+   "organizer": "The Emirates Group",
+   "url": "https://www.emiratesgroupcareers.com/search-and-apply/",
+   "category": "internships",
+   "deadline": "2027-01-31",
+   "confirmed": true,
+   "levels": [
+    "grad",
+    "undergrad"
+   ],
+   "fields": [
+    "business",
+    "tech"
+   ],
+   "place": "United Arab Emirates",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "Not stated. Internships are usually paid, but we couldn't confirm this.",
+   "summary": "Internship and summer training programme in Dubai. The Emirates careers site lists a closing date of 31 Jan 2027. A job board says it is open to UAE Nationals and holders of a valid UAE residence visa. Check graduate-level eligibility and the exact listing on the careers page before applying.",
+   "added": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "409e53623a",
+   "title": "Harvard Business School Venture Capital & Private Equity Conference 2027",
+   "organizer": "HBS Venture Capital & Private Equity Club",
+   "url": "https://www.eventbrite.com/e/1988337995469/",
+   "category": "conferences",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "grad"
+   ],
+   "fields": [
+    "business"
+   ],
+   "place": "United States",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "",
+   "summary": "A student-run conference in Boston on February 13, 2027, where you can meet VC and PE investors. Check the event page for ticket prices.",
+   "added": "2026-12-17",
+   "checked": "2026-12-15"
+  },
+  {
+   "id": "6c90046d72",
+   "title": "Columbia Student Investment Management Association (CSIMA) Conference",
+   "organizer": "Columbia Business School",
+   "url": "https://business.columbia.edu/heilbrunn/events/columbia-student-investment-management-association-conference",
+   "category": "conferences",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "grad"
+   ],
+   "fields": [
+    "business"
+   ],
+   "place": "United States",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "",
+   "summary": "A student-run investing conference in New York with practitioner speakers. The 2026 edition was on February 6, and the 2027 date isn't announced yet.",
+   "added": "2026-12-17",
+   "checked": "2026-12-15"
+  },
+  {
+   "id": "961885d9ed",
+   "title": "AFP 2027 Conference: Student & Early Career Grant",
+   "organizer": "Association for Financial Professionals",
+   "url": "https://conference.financialprofessionals.org/general-information/information-for/afp-grant-program",
+   "category": "conferences",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "grad"
+   ],
+   "fields": [
+    "business"
+   ],
+   "place": "United States",
+   "open_to": "any",
+   "min_age": 21,
+   "max_age": null,
+   "free": true,
+   "cost": "",
+   "summary": "The grant covers registration for a major finance conference in Washington, D.C., November 7–10, 2027. Travel may not be covered.",
+   "added": "2026-12-17",
+   "checked": "2026-12-15"
+  },
+  {
+   "id": "e02933683f",
+   "title": "International Young Finance Scholars Conference 2027",
+   "organizer": "University of Sussex",
+   "url": "https://www.sussex.ac.uk/collaborate/events/iyfs-conference",
+   "category": "conferences",
+   "deadline": null,
+   "confirmed": false,
+   "levels": [
+    "grad"
+   ],
+   "fields": [
+    "business"
+   ],
+   "place": "Online",
+   "open_to": "any",
+   "min_age": null,
+   "max_age": null,
+   "free": null,
+   "cost": "",
+   "summary": "An online conference for early-career finance researchers on April 8–9, 2027, with a keynote and an editor panel.",
+   "added": "2026-12-17",
+   "checked": "2026-12-15"
+  }
+ ]
+}
